@@ -1,7 +1,7 @@
 import os
 
-# Tera Telegram Bot Token (Jo tune diya tha)
-TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "7963388753:AAEqw2Jm8iV_pM4t-1n_x6... [Tera Token]")
+# Tera 100% Verified Telegram Bot Token
+TELEGRAM_BOT_TOKEN = "9100484773:AAH5udPn7mtTDMpAbrzes3SDzbHVzEg5psg"
 
-# Webhook URL (Jab hum cloud par deploy karenge)
-WEBHOOK_URL = os.getenv("WEBHOOK_URL", "https://tera-app-name.onrender.com/webhook")
+# Webhook URL (Render par deploy hone ke baad ka link)
+WEBHOOK_URL = os.getenv("WEBHOOK_URL", "https://alaadinkajinn.onrender.com/webhook")
